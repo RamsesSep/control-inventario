@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ____ MENU ____ */
+.menu {
+    width: 100%;
+    height: 8dvh;
+    background-color: lightblue;
+    margin-bottom: 2%;
+}
+
+/* ____ CONTENEDOR PRINCIPAL ____ */
+body {
+    display: grid;
+    place-items: center;
+}
+.main-container {
+    display: grid;
+    background-color: transparent;
+    width: 90%;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+}
+
+/* ____ FILTROS ____ */
+.filtros {
+    background-color: lightcyan;
+}
+
+/* ____ INVENTARIO ACTUAL ____ */
+.inventario-actual {
+    background-color: lightgreen;
+}
+
+.tabla-inventario-actual {
+    border: 5px solid black;
+}
+.encabezados {
+    padding: 5px;
+    border: 2px solid red;
+}
